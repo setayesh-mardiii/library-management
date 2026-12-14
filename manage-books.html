@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>مدیریت کتاب‌ها | سامانه مدیریت کتابخانه</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body class="manage-books-page">
+
+    <!-- هدر صفحه -->
+
+    <header class="manage-books-header">
+
+        <a href="index.html" class="manage-books-logo">
+            <i class="fa-solid fa-book-open"></i>
+            <span>کتاب‌خانه</span>
+        </a>
+
+        <a href="index.html" class="manage-books-home">
+            <i class="fa-solid fa-arrow-right"></i>
+            بازگشت به صفحه اصلی
+        </a>
+
+    </header>
+
+
+    <!-- محتوای اصلی -->
+
+    <main class="manage-books-main">
+
+        <!-- عنوان صفحه -->
+
+        <div class="manage-books-title">
+
+            <div class="manage-books-title-icon">
+                <i class="fa-solid fa-books"></i>
+            </div>
+
+            <div>
+                <span>پنل مدیریت کتابخانه</span>
+                <h1>مدیریت کتاب‌ها</h1>
+
+                <p>
+                    فهرست کتاب‌های ثبت‌شده را مشاهده و اطلاعات آن‌ها را مدیریت کنید.
+                </p>
+            </div>
+
+        </div>
+
+
+        <!-- آمار کتابخانه -->
+
+        <section class="manage-books-stats">
+
+            <div class="manage-stat-card">
+                <div class="manage-stat-icon">
+                    <i class="fa-solid fa-book"></i>
+                </div>
+
+                <div>
+                    <span>تعداد کل کتاب‌ها</span>
+                    <strong>۱۲۵۰</strong>
+                </div>
+            </div>
+
+
+            <div class="manage-stat-card">
+                <div class="manage-stat-icon">
+                    <i class="fa-solid fa-check-circle"></i>
+                </div>
+
+                <div>
+                    <span>کتاب‌های موجود</span>
+                    <strong>۹۸۰</strong>
+                </div>
+            </div>
+
+
+            <div class="manage-stat-card">
+                <div class="manage-stat-icon">
+                    <i class="fa-solid fa-bookmark"></i>
+                </div>
+
+                <div>
+                    <span>کتاب‌های امانت داده‌شده</span>
+                    <strong>۲۷۰</strong>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- بخش فهرست کتاب‌ها -->
+
+        <section class="manage-books-section">
+
+            <div class="manage-books-section-heading">
+
+                <div>
+                    <h2>
+                        <i class="fa-solid fa-list"></i>
+                        فهرست کتاب‌ها
+                    </h2>
+
+                    <p>
+                        اطلاعات کتاب‌های موجود در سامانه
+                    </p>
+                </div>
+
+                <a href="add-book.html" class="manage-add-book">
+                    <i class="fa-solid fa-plus"></i>
+                    افزودن کتاب جدید
+                </a>
+
+            </div>
+
+
+            <!-- جستجو و فیلتر -->
+
+            <div class="manage-books-tools">
+
+                <div class="manage-books-search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input
+                        type="text"
+                        placeholder="جستجو بر اساس عنوان یا نویسنده..."
+                    >
+                </div>
+
+                <select class="manage-books-filter">
+                    <option value="">همه دسته‌بندی‌ها</option>
+                    <option value="computer">کامپیوتر و فناوری</option>
+                    <option value="literature">ادبیات و رمان</option>
+                    <option value="science">علوم پایه</option>
+                    <option value="management">مدیریت و اقتصاد</option>
+                </select>
+
+            </div>
+
+
+            <!-- جدول کتاب‌ها -->
+
+            <div class="manage-books-table-wrapper">
+
+                <table class="manage-books-table">
+
+                    <thead>
+                        <tr>
+                            <th>تصویر</th>
+                            <th>عنوان کتاب</th>
+                            <th>نویسنده</th>
+                            <th>دسته‌بندی</th>
+                            <th>موجودی</th>
+                            <th>وضعیت</th>
+                            <th>عملیات</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>
+                                <img src="img/book-1.jpg" alt="جلد کتاب اول">
+                            </td>
+
+                            <td>آموزش برنامه‌نویسی</td>
+                            <td>علی رضایی</td>
+                            <td>کامپیوتر</td>
+                            <td>۱۲ نسخه</td>
+
+                            <td>
+                                <span class="book-status available">
+                                    موجود
+                                </span>
+                            </td>
+
+                            <td>
+                                <div class="manage-book-actions">
+                                    <a href="edit-book.html" class="book-edit-btn">
+                                        <i class="fa-solid fa-pen"></i>
+                                        ویرایش
+                                    </a>
+
+                                    <button type="button" class="book-delete-btn">
+                                        <i class="fa-solid fa-trash"></i>
+                                        حذف
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+
+
+                        <tr>
+                            <td>
+                                <img src="img/book-2.jpg" alt="جلد کتاب دوم">
+                            </td>
+
+                            <td>هنر داستان‌نویسی</td>
+                            <td>مریم احمدی</td>
+                            <td>ادبیات</td>
+                            <td>۵ نسخه</td>
+
+                            <td>
+                                <span class="book-status available">
+                                    موجود
+                                </span>
+                            </td>
+
+                            <td>
+                                <div class="manage-book-actions">
+                                    <a href="edit-book.html" class="book-edit-btn">
+                                        <i class="fa-solid fa-pen"></i>
+                                        ویرایش
+                                    </a>
+
+                                    <button type="button" class="book-delete-btn">
+                                        <i class="fa-solid fa-trash"></i>
+                                        حذف
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                                                <tr>
+                            <td>
+                                <img src="img/book-3.jpg" alt="جلد کتاب سوم">
+                            </td>
+
+                            <td>مبانی علوم پایه</td>
+                            <td>رضا محمدی</td>
+                            <td>علوم پایه</td>
+                            <td>۰ نسخه</td>
+
+                            <td>
+                                <span class="book-status unavailable">
+                                    ناموجود
+                                </span>
+                            </td>
+
+                            <td>
+                                <div class="manage-book-actions">
+                                    <a href="edit-book.html" class="book-edit-btn">
+                                        <i class="fa-solid fa-pen"></i>
+                                        ویرایش
+                                    </a>
+
+                                    <button type="button" class="book-delete-btn">
+                                        <i class="fa-solid fa-trash"></i>
+                                        حذف
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+
+
+                        <tr>
+                            <td>
+                                <img src="img/book-4.jpg" alt="جلد کتاب چهارم">
+                            </td>
+
+                            <td>مدیریت و کسب‌وکار</td>
+                            <td>سارا کریمی</td>
+                            <td>مدیریت</td>
+                            <td>۸ نسخه</td>
+
+                            <td>
+                                <span class="book-status available">
+                                    موجود
+                                </span>
+                            </td>
+
+                            <td>
+                                <div class="manage-book-actions">
+                                    <a href="edit-book.html" class="book-edit-btn">
+                                        <i class="fa-solid fa-pen"></i>
+                                        ویرایش
+                                    </a>
+
+                                    <button type="button" class="book-delete-btn">
+                                        <i class="fa-solid fa-trash"></i>
+                                        حذف
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+            <!-- صفحه بندی -->
+
+            <div class="manage-books-pagination">
+
+                <span>نمایش ۱ تا ۴ از ۱۲۵۰ کتاب</span>
+
+                <div class="pagination-buttons">
+                    <button type="button">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+
+                    <button type="button" class="active">۱</button>
+                    <button type="button">۲</button>
+                    <button type="button">۳</button>
+
+                    <button type="button">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- پیام تأیید حذف -->
+
+        <div class="delete-confirm-card">
+
+            <div class="delete-confirm-icon">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+            </div>
+
+            <div class="delete-confirm-text">
+                <h3>تأیید حذف کتاب</h3>
+
+                <p>
+                    آیا از حذف این کتاب اطمینان دارید؟
+                    این عملیات پس از تأیید قابل بازگشت نخواهد بود.
+                </p>
+            </div>
+
+            <div class="delete-confirm-actions">
+                <button type="button" class="delete-confirm-btn">
+                    بله، حذف شود
+                </button>
+
+                <button type="button" class="delete-cancel-btn">
+                    انصراف
+                </button>
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- فوتر -->
+
+    <footer class="manage-books-footer">
+        <p>
+            تمامی حقوق این سامانه متعلق به کتاب‌خانه است.
+        </p>
+    </footer>
+
+</body>
+</html>

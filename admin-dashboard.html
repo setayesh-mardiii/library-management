@@ -1,0 +1,323 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>داشبورد مدیریت | سامانه مدیریت کتابخانه</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="admin-header">
+        <div class="admin-header-inner">
+
+            <a href="index.html" class="admin-logo">
+                <i class="fa-solid fa-book-open"></i>
+                <span>کتاب‌خانه</span>
+            </a>
+
+            <nav class="admin-nav">
+                <a href="index.html">صفحه اصلی</a>
+                <a href="manage-books.html">مدیریت کتاب‌ها</a>
+                <a href="add-book.html">افزودن کتاب</a>
+                <a href="borrow-books.html">امانت‌ها</a>
+                <a href="return-books.html">بازگشت کتاب</a>
+                <a href="reserve-books.html">رزروها</a>
+                <a href="reviews.html">نظرات کاربران</a>
+                <a href="admin-dashboard.html" class="active">داشبورد مدیریت</a>
+            </nav>
+
+            <a href="login.html" class="admin-exit">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                خروج
+            </a>
+
+        </div>
+    </header>
+
+    <main class="admin-main">
+
+        <!-- Page Heading -->
+        <section class="admin-welcome">
+            <div>
+                <span class="admin-label">پنل مدیریتی کتابخانه</span>
+                <h1>داشبورد مدیریت</h1>
+                <p>نمای کلی از وضعیت کتابخانه و فعالیت کاربران</p>
+            </div>
+
+            <div class="admin-welcome-icon">
+                <i class="fa-solid fa-chart-line"></i>
+            </div>
+        </section>
+
+        <!-- Statistics -->
+        <section class="admin-stats">
+
+            <div class="admin-stat-card">
+                <div class="admin-stat-icon green">
+                    <i class="fa-solid fa-book"></i>
+                </div>
+                <div>
+                    <span>تعداد کل کتاب‌ها</span>
+                    <strong>۲,۴۵۰</strong>
+                    <small>عنوان موجود در کتابخانه</small>
+                </div>
+            </div>
+
+            <div class="admin-stat-card">
+                <div class="admin-stat-icon gold">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+                <div>
+                    <span>کاربران ثبت‌نام‌شده</span>
+                    <strong>۸۶۰</strong>
+                    <small>اعضای کتابخانه</small>
+                </div>
+            </div>
+
+            <div class="admin-stat-card">
+                <div class="admin-stat-icon blue">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+                <div>
+                    <span>امانت‌های فعال</span>
+                    <strong>۱۲۴</strong>
+                    <small>کتاب‌های نزد کاربران</small>
+                </div>
+            </div>
+
+            <div class="admin-stat-card">
+                <div class="admin-stat-icon orange">
+                    <i class="fa-solid fa-bookmark"></i>
+                </div>
+                <div>
+                    <span>درخواست‌های رزرو</span>
+                    <strong>۳۸</strong>
+                    <small>رزروهای ثبت‌شده</small>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Recent Borrows -->
+        <section class="admin-content-section">
+
+            <div class="admin-section-heading">
+                <div>
+                    <h2>آخرین امانت‌ها</h2>
+                    <p>آخرین درخواست‌های امانت ثبت‌شده در کتابخانه</p>
+                </div>
+
+                <a href="borrow-books.html" class="admin-view-link">
+                    مشاهده همه
+                    <i class="fa-solid fa-arrow-left"></i>
+                </a>
+            </div>
+
+            <div class="admin-table-wrapper">
+                <table class="admin-table">
+
+                    <thead>
+                        <tr>
+                            <th>نام کاربر</th>
+                            <th>عنوان کتاب</th>
+                            <th>تاریخ امانت</th>
+                            <th>وضعیت</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>سارا محمدی</td>
+                            <td>اثر مرکب</td>
+                            <td>۱۴۰۵/۰۹/۱۲</td>
+                            <td><span class="admin-status active-status">فعال</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>علی رضایی</td>
+                            <td>شازده کوچولو</td>
+                            <td>۱۴۰۵/۰۹/۱۱</td>
+                            <td><span class="admin-status returned-status">بازگشت داده شد</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>نگار احمدی</td>
+                            <td>ملت عشق</td>
+                            <td>۱۴۰۵/۰۹/۱۰</td>
+                            <td><span class="admin-status active-status">فعال</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>محمد کریمی</td>
+                            <td>انسان در جست‌وجوی معنا</td>
+                            <td>۱۴۰۵/۰۹/۰۹</td>
+                            <td><span class="admin-status pending-status">در انتظار</span></td>
+                        </tr>
+                    </tbody>
+
+                </table>
+            </div>
+
+        </section>
+
+        <!-- Recent Users -->
+        <section class="admin-content-section">
+
+            <div class="admin-section-heading">
+                <div>
+                    <h2>آخرین کاربران</h2>
+                    <p>فهرست اعضای جدید کتابخانه</p>
+                </div>
+            </div>
+
+            <div class="admin-users">
+
+                <div class="admin-user-item">
+                    <div class="admin-user-avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                    <div class="admin-user-info">
+                        <strong>مریم حسینی</strong>
+                        <span>عضویت: ۱۴۰۵/۰۹/۱۲</span>
+                    </div>
+                    <span class="admin-user-badge">عضو جدید</span>
+                </div>
+
+                <div class="admin-user-item">
+                    <div class="admin-user-avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                    <div class="admin-user-info">
+                        <strong>امیر محمدی</strong>
+                        <span>عضویت: ۱۴۰۵/۰۹/۱۱</span>
+                    </div>
+                    <span class="admin-user-badge">عضو جدید</span>
+                </div>
+
+                <div class="admin-user-item">
+                    <div class="admin-user-avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                    <div class="admin-user-info">
+                        <strong>زهرا احمدی</strong>
+                        <span>عضویت: ۱۴۰۵/۰۹/۱۰</span>
+                    </div>
+                    <span class="admin-user-badge">عضو جدید</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Quick Access -->
+        <section class="admin-content-section">
+
+            <div class="admin-section-heading">
+                <div>
+                    <h2>دسترسی سریع</h2>
+                    <p>مدیریت بخش‌های مختلف سامانه</p>
+                </div>
+            </div>
+
+            <div class="admin-shortcuts">
+
+                <a href="manage-books.html" class="admin-shortcut">
+                    <i class="fa-solid fa-book"></i>
+                    <strong>مدیریت کتاب‌ها</strong>
+                    <span>مشاهده و مدیریت کتاب‌ها</span>
+                </a>
+
+                <a href="add-book.html" class="admin-shortcut">
+                    <i class="fa-solid fa-plus-circle"></i>
+                    <strong>افزودن کتاب</strong>
+                    <span>ثبت کتاب جدید</span>
+                </a>
+
+                <a href="borrow-books.html" class="admin-shortcut">
+                    <i class="fa-solid fa-book-open"></i>
+                    <strong>مدیریت امانت‌ها</strong>
+                    <span>بررسی درخواست‌های امانت</span>
+                </a>
+
+                <a href="return-books.html" class="admin-shortcut">
+                    <i class="fa-solid fa-rotate-left"></i>
+                    <strong>بازگشت کتاب</strong>
+                    <span>بررسی بازگشت کتاب‌ها</span>
+                </a>
+
+                <a href="reserve-books.html" class="admin-shortcut">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <strong>مدیریت رزروها</strong>
+                    <span>مشاهده درخواست‌های رزرو</span>
+                </a>
+
+                <a href="reviews.html" class="admin-shortcut">
+                    <i class="fa-solid fa-star"></i>
+                    <strong>نظرات کاربران</strong>
+                    <span>مشاهده امتیازها و دیدگاه‌ها</span>
+                </a>
+
+            </div>
+
+        </section>
+
+        <p class="admin-demo-note">
+            <i class="fa-solid fa-circle-info"></i>
+            اطلاعات آماری و جدول‌های این صفحه نمونه و نمایشی هستند.
+        </p>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="admin-footer">
+
+        <div class="admin-footer-inner">
+
+            <div>
+                <a href="index.html" class="admin-logo">
+                    <i class="fa-solid fa-book-open"></i>
+                    <span>کتاب‌خانه</span>
+                </a>
+
+                <p>
+                    سامانه مدیریت کتابخانه با هدف سامان‌دهی خدمات
+                    و دسترسی آسان به منابع مطالعاتی.
+                </p>
+            </div>
+
+            <div class="admin-footer-links">
+                <h3>مدیریت کتابخانه</h3>
+                <a href="manage-books.html">مدیریت کتاب‌ها</a>
+                <a href="add-book.html">افزودن کتاب</a>
+                <a href="borrow-books.html">امانت کتاب</a>
+                <a href="return-books.html">بازگشت کتاب</a>
+            </div>
+
+            <div class="admin-footer-links">
+                <h3>بخش‌های سامانه</h3>
+                <a href="digital-library.html">کتابخانه دیجیتال</a>
+                <a href="audio-library.html">کتابخانه صوتی</a>
+                <a href="reviews.html">نظرات کاربران</a>
+                <a href="profile.html">پروفایل کاربری</a>
+            </div>
+
+        </div>
+
+        <div class="admin-footer-bottom">
+            <p>تمام حقوق این سامانه محفوظ است.</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>

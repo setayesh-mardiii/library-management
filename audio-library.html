@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>کتابخانه صوتی | سامانه مدیریت کتابخانه</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="audio-header">
+        <div class="audio-container audio-nav">
+
+            <a href="index.html" class="audio-logo">
+                <i class="fa-solid fa-book-open"></i>
+                <span>کتاب‌خانه</span>
+            </a>
+
+            <nav class="audio-menu">
+                <a href="index.html">صفحه اصلی</a>
+                <a href="search-books.html">جست‌وجوی کتاب</a>
+                <a href="borrow-books.html">امانت کتاب</a>
+                <a href="reserve-books.html">رزرو کتاب</a>
+                <a href="digital-library.html">کتابخانه دیجیتال</a>
+                <a href="audio-library.html" class="active">کتابخانه صوتی</a>
+                <a href="profile.html">پروفایل</a>
+            </nav>
+
+            <a href="login.html" class="audio-login">
+                <i class="fa-regular fa-user"></i>
+                ورود
+            </a>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+        <section class="audio-hero">
+            <div class="audio-container audio-hero-content">
+
+                <div class="audio-hero-text">
+                    <span class="audio-eyebrow">کتاب‌ها را بشنوید</span>
+
+                    <h1>
+                        کتابخانه صوتی
+                        <span>همراه همیشگی لحظه‌های شما</span>
+                    </h1>
+
+                    <p>
+                        با مجموعه‌ای از کتاب‌های صوتی و پادکست‌های متنوع،
+                        در هر زمان از دنیای یادگیری و داستان لذت ببرید.
+                    </p>
+
+                    <a href="#audio-books" class="audio-primary-btn">
+                        کشف محتوای صوتی
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+                </div>
+
+                <div class="audio-hero-image">
+                    <img src="img/hero-library.png" alt="کتابخانه">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Search -->
+        <section class="audio-search-section">
+            <div class="audio-container">
+
+                <div class="audio-search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input type="text" placeholder="نام کتاب صوتی، پادکست یا گوینده را جست‌وجو کنید">
+
+                    <button type="button">جست‌وجو</button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="audio-categories audio-container">
+
+            <div class="audio-section-heading">
+                <div>
+                    <span>محتوای موردعلاقه شما</span>
+                    <h2>دسته‌بندی صوتی</h2>
+                </div>
+            </div>
+
+            <div class="audio-category-grid">
+
+                <a href="#audio-books" class="audio-category-card">
+                    <i class="fa-solid fa-book"></i>
+                    <h3>کتاب صوتی</h3>
+                    <span>شنیدن کتاب‌های محبوب</span>
+                </a>
+
+                <a href="#audio-books" class="audio-category-card">
+                    <i class="fa-solid fa-microphone"></i>
+                    <h3>پادکست</h3>
+                    <span>موضوعات شنیدنی</span>
+                </a>
+
+                <a href="#audio-books" class="audio-category-card">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <h3>آموزشی</h3>
+                    <span>یادگیری در هر زمان</span>
+                </a>
+
+                <a href="#audio-books" class="audio-category-card">
+                    <i class="fa-solid fa-brain"></i>
+                    <h3>روان‌شناسی</h3>
+                    <span>رشد فردی و ذهنی</span>
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Audio Books -->
+        <section class="audio-books-section" id="audio-books">
+            <div class="audio-container">
+
+                <div class="audio-section-heading">
+                    <div>
+                        <span>پیشنهادهای کتابخانه</span>
+                        <h2>کتاب‌ها و محتواهای صوتی</h2>
+                    </div>
+                </div>
+
+                <div class="audio-books-grid">
+
+                    <article class="audio-book-card">
+                        <div class="audio-book-image">
+                            <img src="img/book-1.jpg" alt="کتاب صوتی اول">
+                            <span class="audio-type">کتاب صوتی</span>
+                        </div>
+
+                        <div class="audio-book-info">
+                            <h3>هنر زندگی</h3>
+                            <p><i class="fa-solid fa-microphone"></i> گوینده: علی رضایی</p>
+
+                            <div class="audio-book-details">
+                                <span><i class="fa-regular fa-clock"></i> ۳ ساعت و ۲۰ دقیقه</span>
+                                <span><i class="fa-solid fa-star"></i> ۴.۸</span>
+                            </div>
+
+                            <a href="#audio-player" class="audio-play-link">
+                                <i class="fa-solid fa-play"></i>
+                                پخش محتوا
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="audio-book-card">
+                        <div class="audio-book-image">
+                            <img src="img/book-2.jpg" alt="کتاب صوتی دوم">
+                            <span class="audio-type">کتاب صوتی</span>
+                        </div>
+
+                        <div class="audio-book-info">
+                            <h3>قدرت عادت</h3>
+                            <p><i class="fa-solid fa-microphone"></i> گوینده: مریم احمدی</p>
+
+                            <div class="audio-book-details">
+                                <span><i class="fa-regular fa-clock"></i> ۴ ساعت و ۱۰ دقیقه</span>
+                                <span><i class="fa-solid fa-star"></i> ۴.۷</span>
+                            </div>
+
+                            <a href="#audio-player" class="audio-play-link">
+                                <i class="fa-solid fa-play"></i>
+                                پخش محتوا
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="audio-book-card">
+                        <div class="audio-book-image">
+                            <img src="img/book-3.jpg" alt="کتاب صوتی سوم">
+                            <span class="audio-type">پادکست</span>
+                        </div>
+
+                        <div class="audio-book-info">
+                            <h3>مسیر موفقیت</h3>
+                            <p><i class="fa-solid fa-microphone"></i> گوینده: سارا محمدی</p>
+
+                            <div class="audio-book-details">
+                                <span><i class="fa-regular fa-clock"></i> ۴۵ دقیقه</span>
+                                <span><i class="fa-solid fa-star"></i> ۴.۶</span>
+                            </div>
+
+                            <a href="#audio-player" class="audio-play-link">
+                                <i class="fa-solid fa-play"></i>
+                                پخش محتوا
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="audio-book-card">
+                        <div class="audio-book-image">
+                            <img src="img/book-4.jpg" alt="کتاب صوتی چهارم">
+                            <span class="audio-type">پادکست</span>
+                        </div>
+
+                        <div class="audio-book-info">
+                            <h3>دنیای دانش</h3>
+                            <p><i class="fa-solid fa-microphone"></i> گوینده: رضا کریمی</p>
+
+                            <div class="audio-book-details">
+                                <span><i class="fa-regular fa-clock"></i> ۵۵ دقیقه</span>
+                                <span><i class="fa-solid fa-star"></i> ۴.۵</span>
+                            </div>
+
+                            <a href="#audio-player" class="audio-play-link">
+                                <i class="fa-solid fa-play"></i>
+                                پخش محتوا
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Audio Player -->
+        <section class="audio-player-section" id="audio-player">
+            <div class="audio-container">
+
+                <div class="audio-player-box">
+
+                    <div class="audio-player-cover">
+                        <img src="img/book-1.jpg" alt="جلد محتوای صوتی">
+                    </div>
+
+                    <div class="audio-player-info">
+                        <span>در حال انتخاب</span>
+                        <h2>هنر زندگی</h2>
+                        <p>کتاب صوتی منتخب کتابخانه</p>
+
+                        <div class="audio-progress">
+                            <div class="audio-progress-fill"></div>
+                        </div>
+
+                        <div class="audio-time">
+                            <span>۰۰:۰۰</span>
+                            <span>۰۳:۲۰:۰۰</span>
+                        </div>
+
+                        <div class="audio-controls">
+                            <button type="button" aria-label="قبلی">
+                                <i class="fa-solid fa-backward-step"></i>
+                            </button>
+
+                            <button type="button" class="audio-main-control" aria-label="پخش">
+                                <i class="fa-solid fa-play"></i>
+                            </button>
+
+                            <button type="button" aria-label="بعدی">
+                                <i class="fa-solid fa-forward-step"></i>
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <p class="audio-player-note">
+                    <i class="fa-solid fa-circle-info"></i>
+                    پخش‌کننده این صفحه نمایشی است و پخش واقعی فایل صوتی در این نسخه فعال نیست.
+                </p>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="audio-footer">
+        <div class="audio-container">
+
+            <div class="audio-footer-content">
+
+                <div class="audio-footer-about">
+                    <a href="index.html" class="audio-logo">
+                        <i class="fa-solid fa-book-open"></i>
+                        <span>کتاب‌خانه</span>
+                    </a>
+
+                    <p>
+                        بستری برای دسترسی آسان به دنیای کتاب،
+                        یادگیری و تجربه مطالعه بهتر.
+                    </p>
+                </div>
+
+                <div class="audio-footer-links">
+                    <h3>دسترسی سریع</h3>
+                    <a href="index.html">صفحه اصلی</a>
+                    <a href="search-books.html">جست‌وجوی کتاب</a>
+                    <a href="borrow-books.html">امانت کتاب</a>
+                    <a href="return-books.html">بازگشت کتاب</a>
+                </div>
+
+                <div class="audio-footer-links">
+                    <h3>کتابخانه</h3>
+                    <a href="digital-library.html">کتابخانه دیجیتال</a>
+                    <a href="audio-library.html">کتابخانه صوتی</a>
+                    <a href="reviews.html">نظرات و امتیازها</a>
+                    <a href="profile.html">پروفایل کاربر</a>
+                </div>
+
+            </div>
+
+            <div class="audio-footer-bottom">
+                <p>تمامی حقوق برای سامانه مدیریت کتابخانه محفوظ است.</p>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>

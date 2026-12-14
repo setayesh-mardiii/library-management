@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>امانت کتاب | کتاب‌خانه</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="borrow-header">
+        <div class="borrow-header-container">
+
+            <a href="index.html" class="borrow-logo">
+                <i class="fa-solid fa-book-open"></i>
+                <span>کتاب‌خانه</span>
+            </a>
+
+            <nav class="borrow-nav">
+                <a href="index.html">صفحه اصلی</a>
+                <a href="search-books.html">جست‌وجوی کتاب</a>
+                <a href="borrow-books.html" class="active">امانت کتاب</a>
+                <a href="reserve-books.html">رزرو کتاب</a>
+                <a href="return-books.html">بازگشت کتاب</a>
+                <a href="profile.html">پروفایل من</a>
+            </nav>
+
+            <div class="borrow-header-actions">
+                <a href="login.html" class="borrow-login-btn">
+                    <i class="fa-solid fa-user"></i>
+                    ورود به حساب
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Page Introduction -->
+        <section class="borrow-hero">
+            <div class="borrow-hero-content">
+
+                <span class="borrow-hero-label">
+                    <i class="fa-solid fa-book-reader"></i>
+                    خدمات اعضای کتابخانه
+                </span>
+
+                <h1>
+                    امانت گرفتن کتاب
+                    <span>و شروع یک تجربه تازه</span>
+                </h1>
+
+                <p>
+                    کتاب مورد علاقه‌ات را انتخاب کن و با امانت گرفتن آن،
+                    قدمی تازه در مسیر یادگیری و مطالعه بردار.
+                </p>
+
+                <a href="#borrow-list" class="borrow-hero-btn">
+                    مشاهده کتاب‌های قابل امانت
+                    <i class="fa-solid fa-arrow-down"></i>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Borrow Books List -->
+        <section class="borrow-list-section" id="borrow-list">
+
+            <div class="borrow-section-heading">
+                <div>
+                    <span class="borrow-section-label">انتخاب کتاب</span>
+                    <h2>کتاب‌های قابل امانت</h2>
+                    <p>از میان کتاب‌های موجود، کتاب مورد علاقه‌ات را انتخاب کن.</p>
+                </div>
+
+                <div class="borrow-book-count">
+                    <i class="fa-solid fa-book"></i>
+                    <span>۴ کتاب موجود</span>
+                </div>
+            </div>
+
+            <div class="borrow-books-grid">
+
+                <!-- Book 1 -->
+                <article class="borrow-book-card">
+                    <div class="borrow-book-image">
+                        <img src="img/book-1.jpg" alt="کتاب اثر مرکب">
+                        <span class="borrow-available">
+                            <i class="fa-solid fa-circle-check"></i>
+                            موجود
+                        </span>
+                    </div>
+
+                    <div class="borrow-book-info">
+                        <span class="borrow-book-category">موفقیت و توسعه فردی</span>
+                        <h3>اثر مرکب</h3>
+                        <p>نویسنده: دارن هاردی</p>
+
+                        <div class="borrow-book-meta">
+                            <span>
+                                <i class="fa-solid fa-book-open"></i>
+                                ۳ نسخه موجود
+                            </span>
+                        </div>
+
+                        <a href="book-details.html" class="borrow-details-btn">
+                            مشاهده جزئیات
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Book 2 -->
+                <article class="borrow-book-card">
+                    <div class="borrow-book-image">
+                        <img src="img/book-2.jpg" alt="کتاب انسان در جستجوی معنا">
+                        <span class="borrow-available">
+                            <i class="fa-solid fa-circle-check"></i>
+                            موجود
+                        </span>
+                    </div>
+
+                    <div class="borrow-book-info">
+                        <span class="borrow-book-category">روانشناسی</span>
+                        <h3>انسان در جستجوی معنا</h3>
+                        <p>نویسنده: ویکتور فرانکل</p>
+
+                        <div class="borrow-book-meta">
+                            <span>
+                                <i class="fa-solid fa-book-open"></i>
+                                ۲ نسخه موجود
+                            </span>
+                        </div>
+
+                        <a href="book-details.html" class="borrow-details-btn">
+                            مشاهده جزئیات
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Book 3 -->
+                <article class="borrow-book-card">
+                    <div class="borrow-book-image">
+                        <img src="img/book-3.jpg" alt="کتاب ملت عشق">
+                        <span class="borrow-available">
+                            <i class="fa-solid fa-circle-check"></i>
+                            موجود
+                        </span>
+                    </div>
+
+                    <div class="borrow-book-info">
+                        <span class="borrow-book-category">رمان و ادبیات</span>
+                        <h3>ملت عشق</h3>
+                        <p>نویسنده: الیف شافاک</p>
+
+                        <div class="borrow-book-meta">
+                            <span>
+                                <i class="fa-solid fa-book-open"></i>
+                                ۴ نسخه موجود
+                            </span>
+                        </div>
+
+                        <a href="book-details.html" class="borrow-details-btn">
+                            مشاهده جزئیات
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Book 4 -->
+                <article class="borrow-book-card">
+                    <div class="borrow-book-image">
+                        <img src="img/book-4.jpg" alt="کتاب کیمیاگر">
+                        <span class="borrow-unavailable">
+                            <i class="fa-solid fa-circle-xmark"></i>
+                            ناموجود
+                        </span>
+                    </div>
+
+                    <div class="borrow-book-info">
+                        <span class="borrow-book-category">رمان و ادبیات</span>
+                        <h3>کیمیاگر</h3>
+                        <p>نویسنده: پائولو کوئیلو</p>
+
+                        <div class="borrow-book-meta">
+                            <span>
+                                <i class="fa-solid fa-book-open"></i>
+                                ۰ نسخه موجود
+                            </span>
+                        </div>
+
+                        <a href="book-details.html" class="borrow-details-btn">
+                            مشاهده جزئیات
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Borrowing Information -->
+        <section class="borrow-rules-section">
+
+            <div class="borrow-rules-heading">
+                <i class="fa-solid fa-circle-info"></i>
+                <h2>شرایط امانت کتاب</h2>
+            </div>
+
+            <div class="borrow-rules-grid">
+
+                <div class="borrow-rule-item">
+                    <i class="fa-solid fa-calendar-days"></i>
+                    <h3>مدت امانت</h3>
+                    <p>مدت معمول امانت کتاب ۱۴ روز است.</p>
+                </div>
+
+                <div class="borrow-rule-item">
+                    <i class="fa-solid fa-rotate"></i>
+                    <h3>تمدید امانت</h3>
+                    <p>تمدید کتاب با توجه به شرایط و درخواست‌های رزرو امکان‌پذیر است.</p>
+                </div>
+
+                <div class="borrow-rule-item">
+                    <i class="fa-solid fa-clock"></i>
+                    <h3>تحویل به‌موقع</h3>
+                    <p>کتاب را در تاریخ تعیین‌شده به کتابخانه بازگردانید.</p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="borrow-footer">
+        <div class="borrow-footer-container">
+
+            <div class="borrow-footer-about">
+                <a href="index.html" class="borrow-footer-logo">
+                    <i class="fa-solid fa-book-open"></i>
+                    کتاب‌خانه
+                </a>
+
+                <p>
+                    همراه شما در مسیر مطالعه، یادگیری و دسترسی آسان
+                    به دنیای کتاب‌ها.
+                </p>
+            </div>
+
+            <div class="borrow-footer-links">
+                <h3>دسترسی سریع</h3>
+                <a href="index.html">صفحه اصلی</a>
+                <a href="search-books.html">جست‌وجوی کتاب</a>
+                <a href="borrow-books.html">امانت کتاب</a>
+            </div>
+
+            <div class="borrow-footer-contact">
+                <h3>خدمات کاربر</h3>
+                <a href="reserve-books.html">رزرو کتاب</a>
+                <a href="return-books.html">بازگشت کتاب</a>
+                <a href="profile.html">پروفایل من</a>
+            </div>
+
+        </div>
+
+        <div class="borrow-footer-bottom">
+            <p>تمامی حقوق این سامانه محفوظ است © ۱۴۰۵</p>
+        </div>
+    </footer>
+
+</body>
+</html>

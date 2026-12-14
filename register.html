@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ثبت‌نام | سامانه مدیریت کتابخانه</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body class="register-page">
+
+    <!-- نوار بالای صفحه -->
+
+    <header class="register-header">
+
+        <a href="index.html" class="register-logo">
+            <i class="fa-solid fa-book-open"></i>
+            <span>کتاب‌خانه</span>
+        </a>
+
+        <a href="index.html" class="register-home">
+            <i class="fa-solid fa-arrow-right"></i>
+            بازگشت به صفحه اصلی
+        </a>
+
+    </header>
+
+
+    <!-- محتوای اصلی صفحه ثبت‌نام -->
+
+    <main class="register-main">
+
+        <!-- بخش معرفی -->
+
+        <section class="register-intro">
+
+            <div class="register-intro-icon">
+                <i class="fa-solid fa-book-open-reader"></i>
+            </div>
+
+            <span class="register-label">
+                به خانواده کتاب‌خوان‌ها بپیوندید
+            </span>
+
+            <h1>
+                دنیای تازه‌ای از
+                <span>دانش و مطالعه</span>
+                در انتظار شماست
+            </h1>
+
+            <p>
+                با ایجاد حساب کاربری در سامانه کتابخانه،
+                به دنیایی از کتاب‌های چاپی، دیجیتال و صوتی دسترسی پیدا کنید
+                و مسیر مطالعه خود را هوشمندانه‌تر دنبال کنید.
+            </p>
+
+            <div class="register-benefits">
+
+                <div class="register-benefit">
+                    <i class="fa-solid fa-book"></i>
+                    <span>دسترسی به منابع متنوع مطالعاتی</span>
+                </div>
+
+                <div class="register-benefit">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span>ذخیره کتاب‌های مورد علاقه</span>
+                </div>
+
+                <div class="register-benefit">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span>پیگیری پیشرفت مطالعاتی</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- فرم ثبت‌نام -->
+
+        <section class="register-form-section">
+
+            <div class="register-form-heading">
+
+                <div class="register-form-icon">
+                    <i class="fa-solid fa-user-plus"></i>
+                </div>
+
+                <h2>ایجاد حساب کاربری</h2>
+
+                <p>
+                    برای عضویت در کتابخانه، اطلاعات زیر را وارد کنید.
+                </p>
+
+            </div>
+
+
+            <form class="register-form">
+
+                <!-- نام و نام خانوادگی -->
+
+                <div class="register-field">
+                    <label for="fullname">
+                        نام و نام خانوادگی
+                    </label>
+
+                    <div class="register-input-box">
+                        <i class="fa-regular fa-user"></i>
+
+                        <input
+                            type="text"
+                            id="fullname"
+                            name="fullname"
+                            placeholder="نام و نام خانوادگی خود را وارد کنید"
+                        >
+                    </div>
+                </div>
+
+
+                <!-- ایمیل -->
+
+                <div class="register-field">
+                    <label for="email">
+                        آدرس ایمیل
+                    </label>
+
+                    <div class="register-input-box">
+                        <i class="fa-regular fa-envelope"></i>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="example@email.com"
+                            dir="ltr"
+                        >
+                    </div>
+                </div>
+
+
+                <!-- شماره تماس -->
+
+                <div class="register-field">
+                    <label for="phone">
+                        شماره تلفن همراه
+                    </label>
+
+                    <div class="register-input-box">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="09xxxxxxxxx"
+                            dir="ltr"
+                        >
+                    </div>
+                </div>
+                                <!-- رمز عبور -->
+
+                <div class="register-field">
+                    <label for="password">
+                        رمز عبور
+                    </label>
+
+                    <div class="register-input-box">
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="رمز عبور خود را وارد کنید"
+                        >
+                    </div>
+                </div>
+
+
+                <!-- تکرار رمز عبور -->
+
+                <div class="register-field">
+                    <label for="confirm-password">
+                        تکرار رمز عبور
+                    </label>
+
+                    <div class="register-input-box">
+                        <i class="fa-solid fa-shield-halved"></i>
+
+                        <input
+                            type="password"
+                            id="confirm-password"
+                            name="confirm-password"
+                            placeholder="رمز عبور را دوباره وارد کنید"
+                        >
+                    </div>
+                </div>
+
+
+                <!-- قوانین و مقررات -->
+
+                <div class="register-terms">
+
+                    <input
+                        type="checkbox"
+                        id="terms"
+                        name="terms"
+                    >
+
+                    <label for="terms">
+                        قوانین و مقررات سامانه را مطالعه کرده و می‌پذیرم.
+                    </label>
+
+                </div>
+
+
+                <!-- دکمه ثبت‌نام -->
+
+                <button type="submit" class="register-submit">
+                    <i class="fa-solid fa-user-plus"></i>
+                    ایجاد حساب کاربری
+                </button>
+
+
+                <!-- لینک ورود -->
+
+                <div class="register-login-link">
+                    قبلاً حساب کاربری دارید؟
+                    <a href="login.html">وارد شوید</a>
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- فوتر -->
+
+    <footer class="register-footer">
+        <p>
+            تمامی حقوق این سامانه متعلق به کتاب‌خانه است.
+        </p>
+    </footer>
+
+</body>
+</html>

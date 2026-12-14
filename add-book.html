@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>افزودن کتاب | سامانه مدیریت کتابخانه</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body class="add-book-page">
+
+    <!-- هدر صفحه -->
+
+    <header class="add-book-header">
+
+        <a href="index.html" class="add-book-logo">
+            <i class="fa-solid fa-book-open"></i>
+            <span>کتاب‌خانه</span>
+        </a>
+
+        <a href="index.html" class="add-book-home">
+            <i class="fa-solid fa-arrow-right"></i>
+            بازگشت به صفحه اصلی
+        </a>
+
+    </header>
+
+
+    <!-- محتوای اصلی -->
+
+    <main class="add-book-main">
+
+        <!-- عنوان صفحه -->
+
+        <div class="add-book-title">
+
+            <div class="add-book-title-icon">
+                <i class="fa-solid fa-book-medical"></i>
+            </div>
+
+            <div>
+                <span>مدیریت کتابخانه</span>
+                <h1>افزودن کتاب جدید</h1>
+
+                <p>
+                    اطلاعات کتاب موردنظر را وارد کنید تا به فهرست کتابخانه اضافه شود.
+                </p>
+            </div>
+
+        </div>
+
+
+        <!-- فرم افزودن کتاب -->
+
+        <section class="add-book-card">
+
+            <div class="add-book-card-heading">
+
+                <div>
+                    <h2>
+                        <i class="fa-solid fa-pen-to-square"></i>
+                        اطلاعات کتاب
+                    </h2>
+
+                    <p>
+                        فیلدهای ستاره‌دار ضروری هستند.
+                    </p>
+                </div>
+
+                <span class="add-book-step">
+                    <i class="fa-solid fa-book"></i>
+                    ثبت کتاب
+                </span>
+
+            </div>
+
+
+            <form class="add-book-form">
+
+                <!-- عنوان کتاب -->
+
+                <div class="add-book-field">
+                    <label for="book-title">
+                        عنوان کتاب *
+                    </label>
+
+                    <div class="add-book-input-box">
+                        <i class="fa-solid fa-book"></i>
+
+                        <input
+                            type="text"
+                            id="book-title"
+                            name="book-title"
+                            placeholder="عنوان کتاب را وارد کنید"
+                            required
+                        >
+                    </div>
+                </div>
+
+
+                <!-- نام نویسنده -->
+
+                <div class="add-book-field">
+                    <label for="book-author">
+                        نام نویسنده *
+                    </label>
+
+                    <div class="add-book-input-box">
+                        <i class="fa-solid fa-user-pen"></i>
+
+                        <input
+                            type="text"
+                            id="book-author"
+                            name="book-author"
+                            placeholder="نام نویسنده را وارد کنید"
+                            required
+                        >
+                    </div>
+                </div>
+
+
+                <!-- نام ناشر -->
+
+                <div class="add-book-field">
+                    <label for="book-publisher">
+                        نام ناشر *
+                    </label>
+
+                    <div class="add-book-input-box">
+                        <i class="fa-solid fa-building"></i>
+
+                        <input
+                            type="text"
+                            id="book-publisher"
+                            name="book-publisher"
+                            placeholder="نام انتشارات را وارد کنید"
+                            required
+                        >
+                    </div>
+                </div>
+
+
+                <!-- شابک -->
+
+                <div class="add-book-field">
+                    <label for="book-isbn">
+                        شماره شابک (ISBN) *
+                    </label>
+
+                    <div class="add-book-input-box">
+                        <i class="fa-solid fa-barcode"></i>
+
+                        <input
+                            type="text"
+                            id="book-isbn"
+                            name="book-isbn"
+                            placeholder="شماره شابک کتاب را وارد کنید"
+                            dir="ltr"
+                            required
+                        >
+                    </div>
+                </div>
+                                <!-- دسته بندی -->
+
+                <div class="add-book-field">
+                    <label for="book-category">
+                        دسته‌بندی کتاب *
+                    </label>
+
+                    <div class="add-book-input-box">
+                        <i class="fa-solid fa-layer-group"></i>
+
+                        <select
+                            id="book-category"
+                            name="book-category"
+                            required
+                        >
+                            <option value="">دسته‌بندی را انتخاب کنید</option>
+                            <option value="computer">کامپیوتر و فناوری</option>
+                            <option value="literature">ادبیات و رمان</option>
+                            <option value="science">علوم پایه</option>
+                            <option value="management">مدیریت و اقتصاد</option>
+                            <option value="history">تاریخ و جغرافیا</option>
+                            <option value="art">هنر و معماری</option>
+                            <option value="other">سایر</option>
+                        </select>
+                    </div>
+                </div>
+
+
+                <!-- تعداد نسخه های فیزیکی -->
+
+                <div class="add-book-field">
+                    <label for="book-count">
+                        تعداد نسخه‌های فیزیکی *
+                    </label>
+
+                    <div class="add-book-input-box">
+                        <i class="fa-solid fa-copy"></i>
+
+                        <input
+                            type="number"
+                            id="book-count"
+                            name="book-count"
+                            placeholder="تعداد نسخه‌ها را وارد کنید"
+                            min="0"
+                            required
+                        >
+                    </div>
+                </div>
+
+
+                <!-- تصویر جلد کتاب -->
+
+                <div class="add-book-field add-book-full-field">
+                    <label for="book-cover">
+                        تصویر جلد کتاب
+                    </label>
+
+                    <div class="add-book-file-box">
+                        <i class="fa-solid fa-cloud-arrow-up"></i>
+
+                        <div>
+                            <strong>انتخاب تصویر جلد کتاب</strong>
+                            <span>فایل تصویر موردنظر را انتخاب کنید.</span>
+                        </div>
+
+                        <input
+                            type="file"
+                            id="book-cover"
+                            name="book-cover"
+                            accept="image/*"
+                        >
+                    </div>
+                </div>
+
+
+                <!-- توضیحات کتاب -->
+
+                <div class="add-book-field add-book-full-field">
+                    <label for="book-description">
+                        توضیحات کتاب
+                    </label>
+
+                    <textarea
+                        id="book-description"
+                        name="book-description"
+                        rows="5"
+                        placeholder="توضیحات مختصری درباره کتاب بنویسید..."
+                    ></textarea>
+                </div>
+
+
+                <!-- دکمه ها -->
+
+                <div class="add-book-actions">
+
+                    <button type="submit" class="add-book-submit">
+                        <i class="fa-solid fa-plus"></i>
+                        ثبت کتاب جدید
+                    </button>
+
+                    <a href="index.html" class="add-book-cancel">
+                        <i class="fa-solid fa-xmark"></i>
+                        انصراف
+                    </a>
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- فوتر -->
+
+    <footer class="add-book-footer">
+        <p>
+            تمامی حقوق این سامانه متعلق به کتاب‌خانه است.
+        </p>
+    </footer>
+
+</body>
+</html>

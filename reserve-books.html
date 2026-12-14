@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>رزرو کتاب | سامانه مدیریت کتابخانه</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="reserve-header">
+        <div class="reserve-container reserve-header-content">
+
+            <a href="index.html" class="reserve-logo">
+                <i class="fa-solid fa-book-open"></i>
+                <span>کتاب‌خانه</span>
+            </a>
+
+            <nav class="reserve-nav">
+                <a href="index.html">صفحه اصلی</a>
+                <a href="search-books.html">جست‌وجوی کتاب</a>
+                <a href="borrow-books.html">امانت کتاب</a>
+                <a href="reserve-books.html" class="active">رزرو کتاب</a>
+                <a href="return-books.html">بازگشت کتاب</a>
+                <a href="profile.html">پروفایل من</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="reserve-hero">
+        <div class="reserve-container">
+
+            <div class="reserve-hero-content">
+                <span class="reserve-label">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    خدمات کتابخانه
+                </span>
+
+                <h1>رزرو کتاب مورد علاقه شما</h1>
+
+                <p>
+                    اگر کتاب مورد نظرت در حال حاضر در دسترس نیست،
+                    می‌تونی اون رو رزرو کنی تا پس از بازگشت، برای دریافتش اقدام کنی.
+                </p>
+
+                <a href="#reserve-list" class="reserve-hero-button">
+                    مشاهده کتاب‌ها
+                    <i class="fa-solid fa-arrow-left"></i>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <main>
+
+        <!-- Reserve Books Section -->
+        <section class="reserve-books-section" id="reserve-list">
+
+            <div class="reserve-container">
+
+                <div class="reserve-section-heading">
+                    <span>فهرست کتاب‌ها</span>
+                    <h2>کتاب‌های قابل رزرو</h2>
+                    <p>کتاب مورد نظرت رو انتخاب کن و درخواست رزروت رو ثبت کن.</p>
+                </div>
+
+                <div class="reserve-books-grid">
+
+                    <!-- Book 1 -->
+                    <div class="reserve-book-card">
+                        <div class="reserve-book-image">
+                            <img src="img/book-1.jpg" alt="اثر مرکب">
+                            <span class="reserve-status available">قابل رزرو</span>
+                        </div>
+
+                        <div class="reserve-book-info">
+                            <h3>اثر مرکب</h3>
+                            <p class="reserve-author">دارن هاردی</p>
+
+                            <div class="reserve-book-detail">
+                                <span><i class="fa-solid fa-book"></i> توسعه فردی</span>
+                                <span><i class="fa-solid fa-calendar"></i> تحویل احتمالی: ۲۵ آذر</span>
+                            </div>
+
+                            <a href="#reserve-conditions" class="reserve-button">
+                                <i class="fa-solid fa-calendar-check"></i>
+                                رزرو کتاب
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Book 2 -->
+                    <div class="reserve-book-card">
+                        <div class="reserve-book-image">
+                            <img src="img/book-2.jpg" alt="انسان در جستجوی معنا">
+                            <span class="reserve-status available">قابل رزرو</span>
+                        </div>
+
+                        <div class="reserve-book-info">
+                            <h3>انسان در جستجوی معنا</h3>
+                            <p class="reserve-author">ویکتور فرانکل</p>
+
+                            <div class="reserve-book-detail">
+                                <span><i class="fa-solid fa-book"></i> روان‌شناسی</span>
+                                <span><i class="fa-solid fa-calendar"></i> تحویل احتمالی: ۲۷ آذر</span>
+                            </div>
+
+                            <a href="#reserve-conditions" class="reserve-button">
+                                <i class="fa-solid fa-calendar-check"></i>
+                                رزرو کتاب
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Book 3 -->
+                    <div class="reserve-book-card">
+                        <div class="reserve-book-image">
+                            <img src="img/book-3.jpg" alt="ملت عشق">
+                            <span class="reserve-status available">قابل رزرو</span>
+                        </div>
+
+                        <div class="reserve-book-info">
+                            <h3>ملت عشق</h3>
+                            <p class="reserve-author">الیف شافاک</p>
+
+                            <div class="reserve-book-detail">
+                                <span><i class="fa-solid fa-book"></i> رمان</span>
+                                <span><i class="fa-solid fa-calendar"></i> تحویل احتمالی: ۲۹ آذر</span>
+                            </div>
+
+                            <a href="#reserve-conditions" class="reserve-button">
+                                <i class="fa-solid fa-calendar-check"></i>
+                                رزرو کتاب
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Book 4 -->
+                    <div class="reserve-book-card">
+                        <div class="reserve-book-image">
+                            <img src="img/book-4.jpg" alt="هنر شفاف اندیشیدن">
+                            <span class="reserve-status unavailable">در انتظار بازگشت</span>
+                        </div>
+
+                        <div class="reserve-book-info">
+                            <h3>هنر شفاف اندیشیدن</h3>
+                            <p class="reserve-author">رولف دوبلی</p>
+
+                            <div class="reserve-book-detail">
+                                <span><i class="fa-solid fa-book"></i> موفقیت</span>
+                                <span><i class="fa-solid fa-clock"></i> زمان تحویل نامشخص</span>
+                            </div>
+
+                            <a href="#reserve-conditions" class="reserve-button">
+                                <i class="fa-solid fa-clock"></i>
+                                مشاهده شرایط
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Reserve Conditions -->
+        <section class="reserve-conditions" id="reserve-conditions">
+
+            <div class="reserve-container">
+
+                <div class="reserve-section-heading">
+                    <span>راهنمای رزرو</span>
+                    <h2>شرایط رزرو کتاب</h2>
+                    <p>قبل از ثبت درخواست، نکات زیر رو مطالعه کن.</p>
+                </div>
+
+                <div class="reserve-conditions-grid">
+
+                    <div class="reserve-condition-card">
+                        <i class="fa-solid fa-calendar-days"></i>
+                        <h3>زمان انتظار</h3>
+                        <p>زمان تحویل کتاب به وضعیت امانت و زمان بازگشت آن بستگی دارد.</p>
+                    </div>
+
+                    <div class="reserve-condition-card">
+                        <i class="fa-solid fa-bell"></i>
+                        <h3>اطلاع‌رسانی</h3>
+                        <p>پس از آماده شدن کتاب، وضعیت درخواست رزرو به شما اطلاع داده می‌شود.</p>
+                    </div>
+
+                    <div class="reserve-condition-card">
+                        <i class="fa-solid fa-book-open"></i>
+                        <h3>دریافت کتاب</h3>
+                        <p>پس از آماده شدن کتاب، برای دریافت آن به کتابخانه مراجعه کنید.</p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="reserve-footer">
+
+        <div class="reserve-container">
+
+            <div class="reserve-footer-content">
+
+                <div class="reserve-footer-about">
+                    <a href="index.html" class="reserve-logo">
+                        <i class="fa-solid fa-book-open"></i>
+                        <span>کتاب‌خانه</span>
+                    </a>
+
+                    <p>
+                        سامانه‌ای برای مدیریت آسان خدمات کتابخانه،
+                        دسترسی به منابع مطالعاتی و تجربه بهتر کتاب‌خوانی.
+                    </p>
+                </div>
+
+                <div class="reserve-footer-links">
+                    <h3>دسترسی سریع</h3>
+                    <a href="index.html">صفحه اصلی</a>
+                    <a href="search-books.html">جست‌وجوی کتاب</a>
+                    <a href="borrow-books.html">امانت کتاب</a>
+                    <a href="reserve-books.html">رزرو کتاب</a>
+                    <a href="return-books.html">بازگشت کتاب</a>
+                </div>
+
+                <div class="reserve-footer-links">
+                    <h3>حساب کاربری</h3>
+                    <a href="profile.html">پروفایل من</a>
+                    <a href="login.html">ورود به حساب</a>
+                </div>
+
+            </div>
+
+            <div class="reserve-footer-bottom">
+                <p>تمام حقوق این سامانه محفوظ است.</p>
+                <span>سامانه مدیریت کتابخانه</span>
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

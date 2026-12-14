@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ویرایش کتاب | سامانه مدیریت کتابخانه</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body class="edit-book-page">
+
+    <!-- هدر صفحه -->
+
+    <header class="edit-book-header">
+
+        <a href="index.html" class="edit-book-logo">
+            <i class="fa-solid fa-book-open"></i>
+            <span>کتاب‌خانه</span>
+        </a>
+
+        <a href="manage-books.html" class="edit-book-back">
+            <i class="fa-solid fa-arrow-right"></i>
+            بازگشت به مدیریت کتاب‌ها
+        </a>
+
+    </header>
+
+    <!-- محتوای اصلی -->
+
+    <main class="edit-book-main">
+
+        <!-- عنوان صفحه -->
+
+        <section class="edit-book-title">
+
+            <div class="edit-book-title-icon">
+                <i class="fa-solid fa-pen-to-square"></i>
+            </div>
+
+            <div>
+                <span>مدیریت منابع کتابخانه</span>
+                <h1>ویرایش اطلاعات کتاب</h1>
+                <p>اطلاعات کتاب موردنظر را بررسی و اصلاح کنید.</p>
+            </div>
+
+        </section>
+
+        <!-- فرم ویرایش -->
+
+        <section class="edit-book-section">
+
+            <div class="edit-book-section-heading">
+                <h2>
+                    <i class="fa-solid fa-book"></i>
+                    مشخصات کتاب
+                </h2>
+
+                <span>ویرایش اطلاعات ثبت‌شده</span>
+            </div>
+
+            <form class="edit-book-form">
+
+                <div class="edit-book-form-grid">
+
+                    <!-- عنوان کتاب -->
+
+                    <div class="edit-book-field">
+                        <label for="edit-title">عنوان کتاب</label>
+
+                        <input
+                            type="text"
+                            id="edit-title"
+                            value="اثر مرکب"
+                            required
+                        >
+                    </div>
+
+                    <!-- نویسنده -->
+
+                    <div class="edit-book-field">
+                        <label for="edit-author">نام نویسنده</label>
+
+                        <input
+                            type="text"
+                            id="edit-author"
+                            value="دارن هاردی"
+                            required
+                        >
+                    </div>
+
+                    <!-- ناشر -->
+
+                    <div class="edit-book-field">
+                        <label for="edit-publisher">ناشر</label>
+
+                        <input
+                            type="text"
+                            id="edit-publisher"
+                            value="انتشارات نسل نواندیش"
+                            required
+                        >
+                    </div>
+
+                    <!-- شابک -->
+
+                    <div class="edit-book-field">
+                        <label for="edit-isbn">شماره شابک</label>
+
+                        <input
+                            type="text"
+                            id="edit-isbn"
+                            value="9786007865200"
+                            required
+                        >
+                    </div>
+
+                    <!-- دسته بندی -->
+
+                    <div class="edit-book-field">
+                        <label for="edit-category">دسته‌بندی کتاب</label>
+
+                        <select id="edit-category" required>
+                            <option value="">انتخاب دسته‌بندی</option>
+                            <option value="management" selected>مدیریت و کسب‌وکار</option>
+                            <option value="literature">ادبیات و رمان</option>
+                            <option value="science">علمی و آموزشی</option>
+                            <option value="history">تاریخ</option>
+                            <option value="psychology">روان‌شناسی</option>
+                        </select>
+                    </div>
+
+                    <!-- تعداد نسخه -->
+
+                    <div class="edit-book-field">
+                        <label for="edit-count">تعداد نسخه فیزیکی</label>
+
+                        <input
+                            type="number"
+                            id="edit-count"
+                            value="12"
+                            min="0"
+                            required
+                        >
+                    </div>
+                                        <!-- تصویر جلد -->
+
+                    <div class="edit-book-field edit-book-full-width">
+
+                        <label for="edit-cover">تصویر جلد کتاب</label>
+
+                        <div class="edit-book-file-box">
+                            <i class="fa-solid fa-image"></i>
+                            <span>انتخاب تصویر جدید برای جلد کتاب</span>
+
+                            <input
+                                type="file"
+                                id="edit-cover"
+                                accept="image/*"
+                            >
+                        </div>
+
+                        <small>در صورت نیاز می‌توانید تصویر جلد را تغییر دهید.</small>
+
+                    </div>
+
+                    <!-- توضیحات -->
+
+                    <div class="edit-book-field edit-book-full-width">
+
+                        <label for="edit-description">توضیحات کتاب</label>
+
+                        <textarea
+                            id="edit-description"
+                            rows="5"
+                        >کتاب اثر مرکب درباره تأثیر تصمیم‌ها و عادت‌های کوچک در دستیابی به موفقیت‌های بزرگ است.</textarea>
+
+                    </div>
+
+                </div>
+
+                <!-- دکمه ها -->
+
+                <div class="edit-book-form-actions">
+
+                    <a href="manage-books.html" class="edit-book-cancel">
+                        <i class="fa-solid fa-xmark"></i>
+                        انصراف
+                    </a>
+
+                    <button type="submit" class="edit-book-save">
+                        <i class="fa-solid fa-floppy-disk"></i>
+                        ذخیره تغییرات
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+        <!-- نکته -->
+
+        <div class="edit-book-notice">
+            <i class="fa-solid fa-circle-info"></i>
+
+            <p>
+                پس از اصلاح اطلاعات، تغییرات باید ذخیره شوند.
+                اطلاعات این صفحه در نسخه فعلی پروژه نمایشی هستند.
+            </p>
+        </div>
+
+    </main>
+
+    <!-- فوتر -->
+
+    <footer class="edit-book-footer">
+        <p>تمام حقوق متعلق به سامانه مدیریت کتابخانه است.</p>
+        <span>طراحی و توسعه سامانه کتاب‌خانه</span>
+    </footer>
+
+</body>
+</html>

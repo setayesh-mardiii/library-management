@@ -1,0 +1,304 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>پروفایل کاربر | سامانه مدیریت کتابخانه</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="profile-header">
+        <div class="profile-container profile-header-content">
+
+            <a href="index.html" class="profile-logo">
+                <i class="fa-solid fa-book-open"></i>
+                <span>کتاب‌خانه</span>
+            </a>
+
+            <nav class="profile-nav">
+                <a href="index.html">صفحه اصلی</a>
+                <a href="search-books.html">جست‌وجوی کتاب</a>
+                <a href="borrow-books.html">امانت کتاب</a>
+                <a href="reserve-books.html">رزرو کتاب</a>
+                <a href="return-books.html">بازگشت کتاب</a>
+                <a href="profile.html" class="active">پروفایل من</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="profile-hero">
+        <div class="profile-container">
+            <div class="profile-hero-content">
+
+                <span class="profile-label">
+                    <i class="fa-solid fa-user"></i>
+                    حساب کاربری
+                </span>
+
+                <h1>پروفایل من</h1>
+
+                <p>
+                    به پنل کاربری خود خوش آمدی.
+                    در این بخش می‌تونی اطلاعات حساب،
+                    کتاب‌های موردعلاقه و فعالیت‌های مطالعاتی خودت رو مشاهده کنی.
+                </p>
+
+            </div>
+        </div>
+    </section>
+
+    <main>
+
+        <!-- Personal Information -->
+        <section class="profile-info-section" id="profile-info-section">
+            <div class="profile-container">
+
+                <div class="profile-section-title">
+                    <span>حساب کاربری</span>
+                    <h2>اطلاعات شخصی من</h2>
+                    <p>اطلاعات حساب کاربری خود را در این بخش مشاهده کن.</p>
+                </div>
+
+                <div class="profile-info-card">
+
+                    <div class="profile-user-avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+
+                    <div class="profile-user-details">
+
+                        <h3>ستایش مردی</h3>
+                        <span class="profile-user-role">عضو کتابخانه</span>
+
+                        <div class="profile-details-grid">
+
+                            <div class="profile-detail-item">
+                                <i class="fa-solid fa-envelope"></i>
+                                <div>
+                                    <span>ایمیل</span>
+                                    <strong>sara.ahmadi@example.com</strong>
+                                </div>
+                            </div>
+
+                            <div class="profile-detail-item">
+                                <i class="fa-solid fa-phone"></i>
+                                <div>
+                                    <span>شماره تماس</span>
+                                    <strong>09121234567</strong>
+                                </div>
+                            </div>
+
+                            <div class="profile-detail-item">
+                                <i class="fa-solid fa-calendar-days"></i>
+                                <div>
+                                    <span>تاریخ عضویت</span>
+                                    <strong>۱۴۰۵/۰۶/۱۵</strong>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <a href="#profile-info-section" class="profile-edit-btn">
+                        <i class="fa-solid fa-pen"></i>
+                        ویرایش اطلاعات
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Reading Statistics -->
+        <section class="profile-stats-section">
+            <div class="profile-container">
+
+                <div class="profile-section-title">
+                    <span>گزارش فعالیت</span>
+                    <h2>آمار مطالعاتی من</h2>
+                    <p>نگاهی به فعالیت‌ها و عملکرد مطالعاتی خود داشته باش.</p>
+                </div>
+
+                <div class="profile-stats-grid">
+
+                    <div class="profile-stat-card">
+                        <div class="profile-stat-icon">
+                            <i class="fa-solid fa-book-open"></i>
+                        </div>
+                        <h3>۱۲</h3>
+                        <p>کتاب مطالعه‌شده</p>
+                    </div>
+
+                    <div class="profile-stat-card">
+                        <div class="profile-stat-icon">
+                            <i class="fa-solid fa-book-bookmark"></i>
+                        </div>
+                        <h3>۳</h3>
+                        <p>کتاب در حال مطالعه</p>
+                    </div>
+
+                    <div class="profile-stat-card">
+                        <div class="profile-stat-icon">
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+                        <h3>۵</h3>
+                        <p>کتاب موردعلاقه</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Favorite Books -->
+        <section class="profile-favorites-section">
+            <div class="profile-container">
+
+                <div class="profile-section-title">
+                    <span>کتاب‌های منتخب</span>
+                    <h2>کتاب‌های موردعلاقه من</h2>
+                    <p>کتاب‌هایی که برای مطالعه در آینده ذخیره کرده‌ای.</p>
+                </div>
+
+                <div class="profile-favorites-grid">
+
+                    <div class="profile-favorite-card">
+                        <div class="profile-favorite-image">
+                            <img src="img/book-1.jpg" alt="کتاب اثر مرکب">
+                        </div>
+                        <div class="profile-favorite-content">
+                            <span>موفقیت و توسعه فردی</span>
+                            <h3>اثر مرکب</h3>
+                            <p>دارن هاردی</p>
+                            <a href="book-details.html">
+                                مشاهده جزئیات
+                                <i class="fa-solid fa-arrow-left"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="profile-favorite-card">
+                        <div class="profile-favorite-image">
+                            <img src="img/book-2.jpg" alt="کتاب انسان در جستجوی معنا">
+                        </div>
+                        <div class="profile-favorite-content">
+                            <span>روان‌شناسی</span>
+                            <h3>انسان در جستجوی معنا</h3>
+                            <p>ویکتور فرانکل</p>
+                            <a href="book-details.html">
+                                مشاهده جزئیات
+                                <i class="fa-solid fa-arrow-left"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="profile-favorite-card">
+                        <div class="profile-favorite-image">
+                            <img src="img/book-3.jpg" alt="کتاب ملت عشق">
+                        </div>
+                        <div class="profile-favorite-content">
+                            <span>رمان و ادبیات</span>
+                            <h3>ملت عشق</h3>
+                            <p>الیف شافاک</p>
+                            <a href="book-details.html">
+                                مشاهده جزئیات
+                                <i class="fa-solid fa-arrow-left"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Profile Quick Links -->
+        <section class="profile-links-section">
+            <div class="profile-container">
+
+                <div class="profile-section-title">
+                    <span>دسترسی سریع</span>
+                    <h2>مدیریت فعالیت‌های من</h2>
+                </div>
+
+                <div class="profile-links-grid">
+
+                    <a href="borrow-books.html" class="profile-link-card">
+                        <i class="fa-solid fa-book"></i>
+                        <span>امانت کتاب</span>
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </a>
+
+                    <a href="reserve-books.html" class="profile-link-card">
+                        <i class="fa-solid fa-bookmark"></i>
+                        <span>رزرو کتاب</span>
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </a>
+
+                    <a href="return-books.html" class="profile-link-card">
+                        <i class="fa-solid fa-rotate-left"></i>
+                        <span>بازگشت کتاب</span>
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="profile-footer">
+        <div class="profile-container">
+
+            <div class="profile-footer-content">
+
+                <div class="profile-footer-about">
+                    <a href="index.html" class="profile-footer-logo">
+                        <i class="fa-solid fa-book-open"></i>
+                        کتاب‌خانه
+                    </a>
+
+                    <p>
+                        سامانه‌ای برای مدیریت آسان خدمات کتابخانه،
+                        امانت کتاب و دسترسی به منابع مطالعاتی.
+                    </p>
+                </div>
+
+                <div class="profile-footer-links">
+                    <h3>دسترسی سریع</h3>
+                    <a href="index.html">صفحه اصلی</a>
+                    <a href="search-books.html">جست‌وجوی کتاب</a>
+                    <a href="borrow-books.html">امانت کتاب</a>
+                    <a href="reserve-books.html">رزرو کتاب</a>
+                    <a href="return-books.html">بازگشت کتاب</a>
+                </div>
+
+                <div class="profile-footer-links">
+                    <h3>حساب کاربری</h3>
+                    <a href="profile.html">پروفایل من</a>
+                    <a href="login.html">خروج از حساب</a>
+                </div>
+
+            </div>
+
+            <div class="profile-footer-bottom">
+                <p>تمامی حقوق این سامانه محفوظ است.</p>
+                <span>سامانه مدیریت کتابخانه</span>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>

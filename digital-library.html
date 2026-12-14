@@ -1,0 +1,305 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>کتابخانه دیجیتال | سامانه مدیریت کتابخانه</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="digital-header">
+        <div class="digital-container digital-nav">
+
+            <a href="index.html" class="digital-logo">
+                <i class="fa-solid fa-book-open"></i>
+                <span>کتاب‌خانه</span>
+            </a>
+
+            <nav class="digital-menu">
+                <a href="index.html">صفحه اصلی</a>
+                <a href="search-books.html">جست‌وجوی کتاب</a>
+                <a href="borrow-books.html">امانت کتاب</a>
+                <a href="reserve-books.html">رزرو کتاب</a>
+                <a href="digital-library.html" class="active">کتابخانه دیجیتال</a>
+                <a href="audio-library.html">کتابخانه صوتی</a>
+                <a href="profile.html">پروفایل</a>
+            </nav>
+
+            <a href="login.html" class="digital-login">
+                <i class="fa-regular fa-user"></i>
+                ورود
+            </a>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+        <section class="digital-hero">
+            <div class="digital-container digital-hero-content">
+
+                <div class="digital-hero-text">
+                    <span class="digital-eyebrow">دنیایی از دانش و داستان</span>
+
+                    <h1>
+                        کتابخانه دیجیتال
+                        <span>همیشه در دسترس شما</span>
+                    </h1>
+
+                    <p>
+                        در هر زمان و هر مکان به دنیای کتاب‌ها دسترسی داشته باشید.
+                        کتاب مورد علاقه خود را پیدا کنید و مطالعه را آغاز کنید.
+                    </p>
+
+                    <a href="#digital-books" class="digital-primary-btn">
+                        مشاهده کتاب‌ها
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+                </div>
+
+                <div class="digital-hero-image">
+                    <img src="img/hero-library.png" alt="فضای کتابخانه">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Search -->
+        <section class="digital-search-section">
+            <div class="digital-container">
+
+                <div class="digital-search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="نام کتاب، نویسنده یا موضوع موردنظر را جست‌وجو کنید">
+                    <button type="button">جست‌وجو</button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="digital-categories digital-container">
+
+            <div class="digital-section-heading">
+                <div>
+                    <span>موضوعات متنوع</span>
+                    <h2>دسته‌بندی کتاب‌ها</h2>
+                </div>
+            </div>
+
+            <div class="digital-category-grid">
+
+                <a href="#digital-books" class="digital-category-card">
+                    <i class="fa-solid fa-flask"></i>
+                    <h3>علمی و آموزشی</h3>
+                    <span>مطالعه و یادگیری</span>
+                </a>
+
+                <a href="#digital-books" class="digital-category-card">
+                    <i class="fa-solid fa-book-open"></i>
+                    <h3>رمان و داستان</h3>
+                    <span>دنیای خیال و ادبیات</span>
+                </a>
+
+                <a href="#digital-books" class="digital-category-card">
+                    <i class="fa-solid fa-landmark"></i>
+                    <h3>تاریخی</h3>
+                    <span>آشنایی با گذشته</span>
+                </a>
+
+                <a href="#digital-books" class="digital-category-card">
+                    <i class="fa-solid fa-brain"></i>
+                    <h3>روان‌شناسی</h3>
+                    <span>شناخت بهتر زندگی</span>
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Popular Books -->
+        <section class="digital-books-section" id="digital-books">
+            <div class="digital-container">
+
+                <div class="digital-section-heading">
+                    <div>
+                        <span>پیشنهاد کتابخانه</span>
+                        <h2>کتاب‌های محبوب</h2>
+                    </div>
+
+                    <a href="#new-books" class="digital-view-all">
+                        مشاهده تازه‌ترین‌ها
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+                </div>
+
+                <div class="digital-books-grid">
+
+                    <article class="digital-book-card">
+                        <div class="digital-book-image">
+                            <img src="img/book-1.jpg" alt="جلد کتاب">
+                            <span class="digital-book-badge">محبوب</span>
+                        </div>
+
+                        <div class="digital-book-info">
+                            <span class="digital-book-category">داستانی</span>
+                            <h3>کتاب اول</h3>
+                            <p>نویسنده: نمونه</p>
+
+                            <div class="digital-book-bottom">
+                                <span><i class="fa-solid fa-star"></i> ۴.۸</span>
+                                <a href="book-details.html">مشاهده کتاب</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="digital-book-card">
+                        <div class="digital-book-image">
+                            <img src="img/book-2.jpg" alt="جلد کتاب">
+                            <span class="digital-book-badge">محبوب</span>
+                        </div>
+
+                        <div class="digital-book-info">
+                            <span class="digital-book-category">آموزشی</span>
+                            <h3>کتاب دوم</h3>
+                            <p>نویسنده: نمونه</p>
+
+                            <div class="digital-book-bottom">
+                                <span><i class="fa-solid fa-star"></i> ۴.۶</span>
+                                <a href="book-details.html">مشاهده کتاب</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="digital-book-card">
+                        <div class="digital-book-image">
+                            <img src="img/book-3.jpg" alt="جلد کتاب">
+                        </div>
+
+                        <div class="digital-book-info">
+                            <span class="digital-book-category">روان‌شناسی</span>
+                            <h3>کتاب سوم</h3>
+                            <p>نویسنده: نمونه</p>
+
+                            <div class="digital-book-bottom">
+                                <span><i class="fa-solid fa-star"></i> ۴.۷</span>
+                                <a href="book-details.html">مشاهده کتاب</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="digital-book-card">
+                        <div class="digital-book-image">
+                            <img src="img/book-4.jpg" alt="جلد کتاب">
+                        </div>
+
+                        <div class="digital-book-info">
+                            <span class="digital-book-category">علمی</span>
+                            <h3>کتاب چهارم</h3>
+                            <p>نویسنده: نمونه</p>
+
+                            <div class="digital-book-bottom">
+                                <span><i class="fa-solid fa-star"></i> ۴.۵</span>
+                                <a href="book-details.html">مشاهده کتاب</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- New Books -->
+        <section class="digital-new-section" id="new-books">
+            <div class="digital-container">
+
+                <div class="digital-section-heading">
+                    <div>
+                        <span>تازه‌های کتابخانه</span>
+                        <h2>جدیدترین کتاب‌ها</h2>
+                    </div>
+                </div>
+
+                <div class="digital-new-box">
+
+                    <div class="digital-new-icon">
+                        <i class="fa-solid fa-book-bookmark"></i>
+                    </div>
+
+                    <div>
+                        <h3>همیشه کتاب‌های تازه‌ای برای کشف کردن وجود دارد!</h3>
+                        <p>
+                            جدیدترین کتاب‌های الکترونیکی را در کتابخانه دیجیتال
+                            دنبال کنید و از دنیای مطالعه لذت ببرید.
+                        </p>
+                    </div>
+
+                    <a href="search-books.html" class="digital-outline-btn">
+                        جست‌وجوی کتاب‌ها
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="digital-footer">
+        <div class="digital-container">
+
+            <div class="digital-footer-content">
+
+                <div class="digital-footer-about">
+                    <a href="index.html" class="digital-logo">
+                        <i class="fa-solid fa-book-open"></i>
+                        <span>کتاب‌خانه</span>
+                    </a>
+
+                    <p>
+                        بستری برای دسترسی آسان به دنیای کتاب،
+                        یادگیری و تجربه مطالعه بهتر.
+                    </p>
+                </div>
+
+                <div class="digital-footer-links">
+                    <h3>دسترسی سریع</h3>
+                    <a href="index.html">صفحه اصلی</a>
+                    <a href="search-books.html">جست‌وجوی کتاب</a>
+                    <a href="borrow-books.html">امانت کتاب</a>
+                    <a href="return-books.html">بازگشت کتاب</a>
+                </div>
+
+                <div class="digital-footer-links">
+                    <h3>کتابخانه</h3>
+                    <a href="digital-library.html">کتابخانه دیجیتال</a>
+                    <a href="audio-library.html">کتابخانه صوتی</a>
+                    <a href="reviews.html">نظرات و امتیازها</a>
+                    <a href="profile.html">پروفایل کاربر</a>
+                </div>
+
+            </div>
+
+            <div class="digital-footer-bottom">
+                <p>تمامی حقوق برای سامانه مدیریت کتابخانه محفوظ است.</p>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>

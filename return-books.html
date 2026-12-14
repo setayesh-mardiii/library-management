@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>بازگشت کتاب | سامانه مدیریت کتابخانه</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="return-header">
+        <div class="return-container return-header-content">
+
+            <a href="index.html" class="return-logo">
+                <i class="fa-solid fa-book-open"></i>
+                <span>کتاب‌خانه</span>
+            </a>
+
+            <nav class="return-nav">
+                <a href="index.html">صفحه اصلی</a>
+                <a href="search-books.html">جست‌وجوی کتاب</a>
+                <a href="borrow-books.html">امانت کتاب</a>
+                <a href="reserve-books.html">رزرو کتاب</a>
+                <a href="return-books.html" class="active">بازگشت کتاب</a>
+                <a href="profile.html">پروفایل من</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="return-hero">
+        <div class="return-container">
+
+            <div class="return-hero-content">
+
+                <span class="return-label">
+                    <i class="fa-solid fa-rotate-left"></i>
+                    خدمات امانت کتابخانه
+                </span>
+
+                <h1>مدیریت بازگشت کتاب‌ها</h1>
+
+                <p>
+                    در این بخش می‌تونی کتاب‌های امانت‌گرفته‌شده،
+                    تاریخ تحویل و وضعیت بازگشت هر کتاب رو مشاهده کنی.
+                </p>
+
+                <a href="#return-list" class="return-hero-button">
+                    مشاهده کتاب‌های امانتی
+                    <i class="fa-solid fa-arrow-left"></i>
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+    <main>
+
+        <!-- Return Books Section -->
+        <section class="return-books-section" id="return-list">
+
+            <div class="return-container">
+
+                <div class="return-section-heading">
+                    <span>مدیریت امانت‌ها</span>
+                    <h2>کتاب‌های امانت‌گرفته‌شده من</h2>
+                    <p>وضعیت و زمان بازگشت کتاب‌هایی که دریافت کرده‌ای رو بررسی کن.</p>
+                </div>
+
+                <!-- Summary Cards -->
+                <div class="return-summary">
+
+                    <div class="return-summary-card">
+                        <i class="fa-solid fa-book"></i>
+                        <div>
+                            <h3>۳</h3>
+                            <p>کتاب امانت‌گرفته‌شده</p>
+                        </div>
+                    </div>
+
+                    <div class="return-summary-card">
+                        <i class="fa-solid fa-clock"></i>
+                        <div>
+                            <h3>۲</h3>
+                            <p>در انتظار بازگشت</p>
+                        </div>
+                    </div>
+
+                    <div class="return-summary-card">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <div>
+                            <h3>۱</h3>
+                            <p>بازگشت داده‌شده</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Book List -->
+                <div class="return-books-list">
+
+                    <!-- Book 1 -->
+                    <div class="return-book-card">
+
+                        <div class="return-book-image">
+                            <img src="img/book-1.jpg" alt="اثر مرکب">
+                        </div>
+
+                        <div class="return-book-info">
+                            <h3>اثر مرکب</h3>
+                            <p class="return-author">نویسنده: دارن هاردی</p>
+
+                            <div class="return-book-details">
+                                <span>
+                                    <i class="fa-solid fa-calendar-plus"></i>
+                                    تاریخ امانت: ۵ آذر ۱۴۰۵
+                                </span>
+
+                                <span>
+                                    <i class="fa-solid fa-calendar-check"></i>
+                                    مهلت بازگشت: ۱۹ آذر ۱۴۰۵
+                                </span>
+                            </div>
+
+                            <span class="return-status pending">
+                                <i class="fa-solid fa-clock"></i>
+                                در انتظار بازگشت
+                            </span>
+                        </div>
+
+                        <div class="return-book-action">
+                            <a href="#return-guide" class="return-button">
+                                <i class="fa-solid fa-rotate-left"></i>
+                                ثبت بازگشت
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <!-- Book 2 -->
+                    <div class="return-book-card">
+
+                        <div class="return-book-image">
+                            <img src="img/book-2.jpg" alt="انسان در جستجوی معنا">
+                        </div>
+
+                        <div class="return-book-info">
+                            <h3>انسان در جستجوی معنا</h3>
+                            <p class="return-author">نویسنده: ویکتور فرانکل</p>
+
+                            <div class="return-book-details">
+                                <span>
+                                    <i class="fa-solid fa-calendar-plus"></i>
+                                    تاریخ امانت: ۸ آذر ۱۴۰۵
+                                </span>
+
+                                <span>
+                                    <i class="fa-solid fa-calendar-check"></i>
+                                    مهلت بازگشت: ۲۲ آذر ۱۴۰۵
+                                </span>
+                            </div>
+
+                            <span class="return-status pending">
+                                <i class="fa-solid fa-clock"></i>
+                                در انتظار بازگشت
+                            </span>
+                        </div>
+
+                        <div class="return-book-action">
+                            <a href="#return-guide" class="return-button">
+                                <i class="fa-solid fa-rotate-left"></i>
+                                ثبت بازگشت
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <!-- Book 3 -->
+                    <div class="return-book-card">
+
+                        <div class="return-book-image">
+                            <img src="img/book-3.jpg" alt="ملت عشق">
+                        </div>
+
+                        <div class="return-book-info">
+                            <h3>ملت عشق</h3>
+                            <p class="return-author">نویسنده: الیف شافاک</p>
+
+                            <div class="return-book-details">
+                                <span>
+                                    <i class="fa-solid fa-calendar-plus"></i>
+                                    تاریخ امانت: ۲۰ آبان ۱۴۰۵
+                                </span>
+
+                                <span>
+                                    <i class="fa-solid fa-calendar-check"></i>
+                                    تاریخ بازگشت: ۴ آذر ۱۴۰۵
+                                </span>
+                            </div>
+
+                            <span class="return-status completed">
+                                <i class="fa-solid fa-circle-check"></i>
+                                بازگشت داده‌شده
+                            </span>
+                        </div>
+
+                        <div class="return-book-action">
+                            <span class="return-completed-text">
+                                <i class="fa-solid fa-check"></i>
+                                تحویل شده
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Return Guide -->
+        <section class="return-guide" id="return-guide">
+
+            <div class="return-container">
+
+                <div class="return-section-heading">
+                    <span>راهنمای استفاده</span>
+                    <h2>مراحل بازگشت کتاب</h2>
+                    <p>برای تحویل کتاب‌های امانتی، مراحل زیر رو دنبال کن.</p>
+                </div>
+
+                <div class="return-guide-grid">
+
+                    <div class="return-guide-card">
+                        <div class="return-guide-icon">
+                            <i class="fa-solid fa-book-open"></i>
+                        </div>
+                        <h3>۱. بررسی کتاب امانتی</h3>
+                        <p>کتابی که قصد بازگرداندن آن را داری از فهرست امانت‌ها انتخاب کن.</p>
+                    </div>
+
+                    <div class="return-guide-card">
+                        <div class="return-guide-icon">
+                            <i class="fa-solid fa-clipboard-check"></i>
+                        </div>
+                        <h3>۲. ثبت درخواست بازگشت</h3>
+                        <p>درخواست بازگشت کتاب را از طریق بخش مربوط به آن ثبت کن.</p>
+                    </div>
+
+                    <div class="return-guide-card">
+                        <div class="return-guide-icon">
+                            <i class="fa-solid fa-building"></i>
+                        </div>
+                        <h3>۳. تحویل به کتابخانه</h3>
+                        <p>کتاب را به مسئول کتابخانه تحویل بده تا بازگشت آن بررسی شود.</p>
+                    </div>
+
+                </div>
+
+                <div class="return-notice">
+                    <i class="fa-solid fa-circle-info"></i>
+                    <p>
+                        لطفاً کتاب‌ها را در موعد مقرر بازگردانید تا سایر اعضا نیز
+                        بتوانند از منابع کتابخانه استفاده کنند.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="return-footer">
+
+        <div class="return-container">
+
+            <div class="return-footer-content">
+
+                <div class="return-footer-about">
+                    <a href="index.html" class="return-logo">
+                        <i class="fa-solid fa-book-open"></i>
+                        <span>کتاب‌خانه</span>
+                    </a>
+
+                    <p>
+                        سامانه‌ای برای مدیریت آسان خدمات کتابخانه،
+                        امانت و بازگشت کتاب و دسترسی به منابع مطالعاتی.
+                    </p>
+                </div>
+
+                <div class="return-footer-links">
+                    <h3>دسترسی سریع</h3>
+                    <a href="index.html">صفحه اصلی</a>
+                    <a href="search-books.html">جست‌وجوی کتاب</a>
+                    <a href="borrow-books.html">امانت کتاب</a>
+                    <a href="reserve-books.html">رزرو کتاب</a>
+                    <a href="return-books.html">بازگشت کتاب</a>
+                </div>
+
+                <div class="return-footer-links">
+                    <h3>حساب کاربری</h3>
+                    <a href="profile.html">پروفایل من</a>
+                    <a href="login.html">ورود به حساب</a>
+                </div>
+
+            </div>
+
+            <div class="return-footer-bottom">
+                <p>تمام حقوق این سامانه محفوظ است.</p>
+                <span>سامانه مدیریت کتابخانه</span>
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

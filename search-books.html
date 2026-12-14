@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>جست‌وجوی کتاب‌ها | سامانه مدیریت کتابخانه</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body class="search-books-page">
+
+    <!-- هدر -->
+
+    <header class="search-books-header">
+
+        <a href="index.html" class="search-books-logo">
+            <i class="fa-solid fa-book-open"></i>
+            <span>کتاب‌خانه</span>
+        </a>
+
+        <nav class="search-books-nav">
+            <a href="index.html">صفحه اصلی</a>
+            <a href="manage-books.html">مدیریت کتاب‌ها</a>
+            <a href="login.html">ورود</a>
+        </nav>
+
+    </header>
+
+    <!-- محتوای اصلی -->
+
+    <main class="search-books-main">
+
+        <!-- عنوان و معرفی -->
+
+        <section class="search-books-hero">
+
+            <div class="search-books-hero-content">
+
+                <span>دنیایی از دانش و مطالعه</span>
+
+                <h1>کتاب مورد علاقه‌ات رو پیدا کن</h1>
+
+                <p>
+                    در میان کتاب‌های متنوع کتابخانه جست‌وجو کن،
+                    مشخصات کتاب‌ها رو ببین و انتخابت رو انجام بده.
+                </p>
+
+            </div>
+
+            <div class="search-books-hero-icon">
+                <i class="fa-solid fa-book-open-reader"></i>
+            </div>
+
+        </section>
+
+        <!-- بخش جستجو -->
+
+        <section class="search-books-panel">
+
+            <div class="search-books-panel-title">
+
+                <h2>
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    جست‌وجوی کتاب
+                </h2>
+
+                <p>عنوان کتاب یا نام نویسنده رو وارد کن.</p>
+
+            </div>
+
+            <form class="search-books-form">
+
+                <div class="search-books-input-box">
+
+                    <i class="fa-solid fa-search"></i>
+
+                    <input
+                        type="search"
+                        placeholder="مثلاً اثر مرکب، شازده کوچولو..."
+                    >
+
+                </div>
+
+                <div class="search-books-category">
+
+                    <i class="fa-solid fa-layer-group"></i>
+
+                    <select>
+                        <option value="">همه دسته‌بندی‌ها</option>
+                        <option value="management">مدیریت و کسب‌وکار</option>
+                        <option value="literature">ادبیات و رمان</option>
+                        <option value="science">علمی و آموزشی</option>
+                        <option value="history">تاریخ</option>
+                        <option value="psychology">روان‌شناسی</option>
+                    </select>
+
+                </div>
+
+                <button type="submit" class="search-books-submit">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    جست‌وجو
+                </button>
+
+            </form>
+
+        </section>
+                <!-- نتایج جستجو -->
+
+        <section class="search-books-results">
+
+            <div class="search-books-results-heading">
+
+                <div>
+                    <span>کتاب‌های کتابخانه</span>
+                    <h2>کتاب‌های پیشنهادی</h2>
+                </div>
+
+                <p>
+                    <i class="fa-solid fa-book"></i>
+                    ۵ کتاب برای نمایش
+                </p>
+
+            </div>
+
+            <!-- کارت های کتاب -->
+
+            <div class="search-books-grid">
+
+                <!-- کتاب اول -->
+
+                <article class="search-book-card">
+
+                    <div class="search-book-image">
+                        <img src="img/book-1.jpg" alt="کتاب اثر مرکب">
+                        <span class="search-book-available">موجود</span>
+                    </div>
+
+                    <div class="search-book-info">
+
+                        <span class="search-book-category">مدیریت و کسب‌وکار</span>
+
+                        <h3>اثر مرکب</h3>
+
+                        <p>نویسنده: دارن هاردی</p>
+
+                        <a href="book-details.html" class="search-book-details">
+                            مشاهده جزئیات
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- کتاب دوم -->
+
+                <article class="search-book-card">
+
+                    <div class="search-book-image">
+                        <img src="img/book-2.jpg" alt="کتاب شازده کوچولو">
+                        <span class="search-book-available">موجود</span>
+                    </div>
+
+                    <div class="search-book-info">
+
+                        <span class="search-book-category">ادبیات و رمان</span>
+
+                        <h3>شازده کوچولو</h3>
+
+                        <p>نویسنده: آنتوان دوسنت اگزوپری</p>
+
+                        <a href="book-details.html" class="search-book-details">
+                            مشاهده جزئیات
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- کتاب سوم -->
+
+                <article class="search-book-card">
+
+                    <div class="search-book-image">
+                        <img src="img/book-3.jpg" alt="کتاب انسان در جستجوی معنا">
+                        <span class="search-book-available">موجود</span>
+                    </div>
+
+                    <div class="search-book-info">
+
+                        <span class="search-book-category">روان‌شناسی</span>
+
+                        <h3>انسان در جستجوی معنا</h3>
+
+                        <p>نویسنده: ویکتور فرانکل</p>
+
+                        <a href="book-details.html" class="search-book-details">
+                            مشاهده جزئیات
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- کتاب چهارم -->
+
+                <article class="search-book-card">
+
+                    <div class="search-book-image">
+                        <img src="img/book-4.jpg" alt="کتاب ملت عشق">
+                        <span class="search-book-unavailable">ناموجود</span>
+                    </div>
+
+                    <div class="search-book-info">
+
+                        <span class="search-book-category">ادبیات و رمان</span>
+
+                        <h3>ملت عشق</h3>
+
+                        <p>نویسنده: الیف شافاک</p>
+
+                        <a href="book-details.html" class="search-book-details">
+                            مشاهده جزئیات
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- کتاب پنجم -->
+
+                <article class="search-book-card">
+
+                    <div class="search-book-image">
+                        <img src="img/book-5.jpg" alt="کتاب تفکر سریع و کند">
+                        <span class="search-book-available">موجود</span>
+                    </div>
+
+                    <div class="search-book-info">
+
+                        <span class="search-book-category">علمی و آموزشی</span>
+
+                        <h3>تفکر سریع و کند</h3>
+
+                        <p>نویسنده: دنیل کانمن</p>
+
+                        <a href="book-details.html" class="search-book-details">
+                            مشاهده جزئیات
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- پیام نبود نتیجه -->
+
+        <section class="search-books-empty">
+
+            <div class="search-books-empty-icon">
+                <i class="fa-solid fa-book-open"></i>
+            </div>
+
+            <h3>کتابی پیدا نشد!</h3>
+
+            <p>
+                متأسفانه کتابی مطابق جست‌وجوی شما پیدا نشد.
+                لطفاً عبارت دیگری را امتحان کنید.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- فوتر -->
+
+    <footer class="search-books-footer">
+
+        <div class="search-books-footer-logo">
+            <i class="fa-solid fa-book-open"></i>
+            کتاب‌خانه
+        </div>
+
+        <p>سامانه مدیریت کتابخانه؛ همراه شما در مسیر دانایی و مطالعه</p>
+
+        <span>تمام حقوق متعلق به سامانه مدیریت کتابخانه است.</span>
+
+    </footer>
+
+</body>
+</html>
